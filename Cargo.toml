@@ -17,23 +17,23 @@ debug = false
 opt-level = "s"
 
 [dependencies]
-anyhow = "1.0.102"
+anyhow = "1.0.105"
 lipl-display-common = "0.4.8"
 lipl-gatt-zbus = "0.5.0"
 login-poweroff-reboot-zbus = "0.4.8"
-serde = { version = "1.0.228", features = ["derive"] }
-serde_with = { version = "3.19.0", default-features = false, features = ["macros"] }
-slint = { version = "1.18.1", default-features = false, features = ["std", "compat-1-2", "renderer-femtovg", "backend-linuxkms"] }
+serde = { version = "1.0.230", features = ["derive"] }
+serde_with = { version = "3.25.0", default-features = false, features = ["macros"] }
+slint = { version = "1.19.1", default-features = false, features = ["std", "compat-1-2", "renderer-femtovg", "backend-linuxkms"] }
 tracing = "0.1.44"
 tracing-log = "0.2.0"
 tracing-appender = "0.2.5"
 tracing-subscriber = { version = "0.3.23", features = ["registry"] }
-toml = "1.1.2"
-tokio = { version = "1.53.2", features = ["macros"] }
+toml = "1.2.3"
+tokio = { version = "1.54.2", features = ["macros"] }
 futures-util = "0.3.34"
 
 [build-dependencies]
-slint-build = "1.16.1"
+slint-build = "1.19.1"
 
 [package.metadata.deb]
 priority = "optional"
